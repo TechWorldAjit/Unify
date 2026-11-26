@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" type="image/jpeg" href="/unify-logo.jpg" />
+    <script>
+      try {
+        var saved = localStorage.getItem('unify-color-scheme');
+        document.querySelector('meta[name="color-scheme"]').content =
+          saved === 'dark' ? 'dark' : saved === 'system' ? 'light dark' : 'light';
+      } catch (e) {}
+    </script>
+    <meta name="description" content="UNIFY — University Social Networking Platform for students and teachers" />
+    <title>Unify</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

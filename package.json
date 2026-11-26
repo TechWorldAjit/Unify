@@ -1,0 +1,16 @@
+{
+  "name": "unify-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "UNIFY - University Social Networking Platform",
+  "scripts": {
+    "dev": "concurrently -n API,WEB -c cyan,magenta \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "build": "npm --prefix client run build",
+    "start": "npm --prefix server run start",
+    "seed": "node server/scripts/seed.js",
+    "test": "node --test server/tests/*.test.js"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
